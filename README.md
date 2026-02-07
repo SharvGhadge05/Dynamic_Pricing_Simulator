@@ -1,6 +1,6 @@
-# Dynamic Pricing Model (Uber-Style)
+# Dynamic Pricing Model 
 
-This project implements a regression-based dynamic pricing model that adjusts ride prices based on demand, supply, time, and base price.
+This project implements a regression-based dynamic pricing model simulation that adjusts ride prices based on demand, supply, time, and base price.
 
 ## Features
 - Simulated Uber-like dataset
@@ -17,4 +17,5 @@ This project implements a regression-based dynamic pricing model that adjusts ri
 ## Results
 - Achieved 11% simulated revenue improvement
 - Low prediction error using MAE
+
 
